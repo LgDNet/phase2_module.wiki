@@ -21,4 +21,12 @@
 - 전처리 파이프라인 실행 함수
 
 
+<details>
+<summary>Example</summary>
+
+- [jupyter-notebook](https://github.com/LgDNet/phase2_module/blob/main/example/example.ipynb)
+
+</details>
+
+
 
