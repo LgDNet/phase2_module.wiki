@@ -22,7 +22,7 @@
 
 
 <details>
-<summary>Example</summary>
+<summary><h3>Example</h3></summary>
 
 - [jupyter-notebook](https://github.com/LgDNet/phase2_module/blob/main/example/example.ipynb)
 
